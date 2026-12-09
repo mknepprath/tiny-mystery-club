@@ -19,7 +19,7 @@
     "@babel/preset-typescript": "^8.0.7",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
-    "cypress": "^16.4.0",
+    "cypress": "^16.5.0",
     "typescript": "^7.0.2"
   }
 }
