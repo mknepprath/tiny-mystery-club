@@ -16,7 +16,7 @@
   },
   "license": "ISC",
   "devDependencies": {
-    "@babel/preset-typescript": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.8",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "cypress": "^16.6.0",
